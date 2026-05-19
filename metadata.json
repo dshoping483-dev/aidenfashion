@@ -1,0 +1,6 @@
+{
+  "name": "AETHER | Luxury Fashion",
+  "description": "A high-end, cinematic ecommerce experience for the modern minimalist. Premium streetwear and luxury essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
